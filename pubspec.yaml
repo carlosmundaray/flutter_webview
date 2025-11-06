@@ -1,0 +1,32 @@
+name: pandaven
+description: Aplicación Flutter que convierte cualquier página web en una app usando WebView
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  webview_flutter: ^4.4.2
+  webview_flutter_android: ^3.10.7
+  webview_flutter_wkwebview: ^3.9.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/img/logo.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#e9e9e1"
+  adaptive_icon_foreground: "assets/img/logo.png"
+
